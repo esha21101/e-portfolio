@@ -1,4 +1,5 @@
 import Link from "next/link";
+import HeroSphere from "@/components/HeroSphere";
 
 const skills = [
   "Python",
@@ -40,78 +41,68 @@ export default function RecruiterPage() {
 
       <section className="min-h-screen flex items-center">
 
-        <div className="max-w-7xl mx-auto px-8 w-full">
+  <div className="max-w-7xl mx-auto px-8 w-full grid lg:grid-cols-2 gap-16 items-center">
 
-          <p className="uppercase tracking-[0.3em] text-zinc-500">
+    {/* Left Side */}
 
-            Software Engineer
+    <div>
 
-          </p>
+      <p className="uppercase tracking-[0.3em] text-zinc-500">
 
-          <h1 className="text-7xl md:text-8xl lg:text-9xl font-bold leading-none mt-6">
+        Software Engineer
 
-            Esha
-            <br />
-            Markam
+      </p>
 
-          </h1>
+      <h1 className="text-7xl md:text-8xl lg:text-9xl font-bold leading-none mt-6">
 
-          <p className="text-zinc-400 text-xl max-w-2xl mt-10 leading-relaxed">
+        Esha
+        <br />
+        Markam
 
-            Building thoughtful software,
-            AI systems and scalable products.
+      </h1>
 
-          </p>
+      <p className="text-zinc-400 text-xl max-w-xl mt-10 leading-relaxed">
 
-          <div className="flex gap-4 mt-12 flex-wrap">
+        Building thoughtful software,
+        AI systems and scalable products.
 
-            <button
-              className="
-              border
-              border-zinc-800
-              rounded-full
-              px-6
-              py-3
-              hover:border-white
-              transition
-              "
-            >
-              Resume
-            </button>
+      </p>
 
-            <button
-              className="
-              border
-              border-zinc-800
-              rounded-full
-              px-6
-              py-3
-              hover:border-white
-              transition
-              "
-            >
-              Github
-            </button>
+      <div className="flex gap-4 mt-12 flex-wrap">
 
-            <button
-              className="
-              border
-              border-zinc-800
-              rounded-full
-              px-6
-              py-3
-              hover:border-white
-              transition
-              "
-            >
-              LinkedIn
-            </button>
+        <button className="border border-zinc-800 rounded-full px-6 py-3 hover:border-white transition">
 
-          </div>
+          Resume
 
-        </div>
+        </button>
 
-      </section>
+        <button className="border border-zinc-800 rounded-full px-6 py-3 hover:border-white transition">
+
+          Github
+
+        </button>
+
+        <button className="border border-zinc-800 rounded-full px-6 py-3 hover:border-white transition">
+
+          LinkedIn
+
+        </button>
+
+      </div>
+
+    </div>
+
+    {/* Right Side */}
+
+    <div className="flex justify-center">
+
+      <HeroSphere />
+
+    </div>
+
+  </div>
+
+</section>
 
       {/* Selected Work */}
 

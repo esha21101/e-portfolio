@@ -128,3 +128,16 @@
     @apply font-sans;
   }
 }
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: black;
+  color: white;
+}
+
+::selection {
+  background: white;
+  color: black;
+}

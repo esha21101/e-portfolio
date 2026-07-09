@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Navbar from "@/components/Navbar";
 import HeroSphere from "@/components/HeroSphere";
 
 const skills = [
@@ -16,202 +16,83 @@ const skills = [
   "Linux",
 ];
 
+const projects = [
+  {
+    title: "BugLens AI",
+    desc: "Turn screen recordings into structured bug reports.",
+  },
+  {
+    title: "RecruitIQ AI",
+    desc: "Rank candidates beyond keyword matching.",
+  },
+  {
+    title: "ProjeX",
+    desc: "Modern project management for engineering teams.",
+  },
+];
+
 export default function RecruiterPage() {
   return (
-    <main className="bg-black text-white">
+    <main className="bg-black text-white min-h-screen">
 
-      {/* Navbar */}
+      <Navbar />
 
-      <nav className="fixed top-0 left-0 w-full z-50 backdrop-blur-md">
-
-        <div className="max-w-7xl mx-auto px-8 py-7">
-
-          <Link
-            href="/"
-            className="text-2xl font-bold tracking-tight"
-          >
-            E/
-          </Link>
-
-        </div>
-
-      </nav>
-
-      {/* Hero */}
+      {/* HERO */}
 
       <section className="min-h-screen flex items-center">
 
-  <div className="max-w-7xl mx-auto px-8 w-full grid lg:grid-cols-2 gap-16 items-center">
+        <div className="max-w-7xl mx-auto px-8 w-full grid lg:grid-cols-2 gap-20 items-center">
 
-    {/* Left Side */}
+          <div>
 
-    <div>
+            <p className="uppercase tracking-[0.4em] text-zinc-500">
 
-      <p className="uppercase tracking-[0.3em] text-zinc-500">
-
-        Software Engineer
-
-      </p>
-
-      <h1 className="text-7xl md:text-8xl lg:text-9xl font-bold leading-none mt-6">
-
-        Esha
-        <br />
-        Markam
-
-      </h1>
-
-      <p className="text-zinc-400 text-xl max-w-xl mt-10 leading-relaxed">
-
-        Building thoughtful software,
-        AI systems and scalable products.
-
-      </p>
-
-      <div className="flex gap-4 mt-12 flex-wrap">
-
-        <button className="border border-zinc-800 rounded-full px-6 py-3 hover:border-white transition">
-
-          Resume
-
-        </button>
-
-        <button className="border border-zinc-800 rounded-full px-6 py-3 hover:border-white transition">
-
-          Github
-
-        </button>
-
-        <button className="border border-zinc-800 rounded-full px-6 py-3 hover:border-white transition">
-
-          LinkedIn
-
-        </button>
-
-      </div>
-
-    </div>
-
-    {/* Right Side */}
-
-    <div className="flex justify-center">
-
-      <HeroSphere />
-
-    </div>
-
-  </div>
-
-</section>
-
-      {/* Selected Work */}
-
-      <section className="max-w-7xl mx-auto px-8 py-40">
-
-        <h2 className="text-5xl font-bold">
-
-          Selected Work
-
-        </h2>
-
-        <div className="grid md:grid-cols-3 gap-6 mt-14">
-
-          <div
-            className="
-            border
-            border-zinc-800
-            rounded-3xl
-            p-8
-            hover:border-white
-            hover:-translate-y-2
-            transition-all
-            duration-300
-            "
-          >
-
-            <h3 className="text-2xl font-semibold">
-
-              BugLens AI
-
-            </h3>
-
-            <p className="text-zinc-400 mt-4">
-
-              Turn screen recordings into structured bug reports.
+              Software Engineer
 
             </p>
 
-            <p className="mt-10">
+            <h1 className="text-7xl md:text-8xl xl:text-9xl font-bold leading-none mt-6">
 
-              Explore →
+              Esha
+              <br />
+              Markam
+
+            </h1>
+
+            <p className="text-zinc-400 text-xl mt-10 max-w-xl leading-relaxed">
+
+              Building thoughtful software,
+              AI systems and scalable products.
 
             </p>
+
+            <div className="flex flex-wrap gap-4 mt-12">
+
+              <button className="group border border-zinc-800 rounded-full px-7 py-3 hover:border-white transition-all duration-300">
+
+                Resume ↗
+
+              </button>
+
+              <button className="group border border-zinc-800 rounded-full px-7 py-3 hover:border-white transition-all duration-300">
+
+                Github ↗
+
+              </button>
+
+              <button className="group border border-zinc-800 rounded-full px-7 py-3 hover:border-white transition-all duration-300">
+
+                LinkedIn ↗
+
+              </button>
+
+            </div>
 
           </div>
 
-          <div
-            className="
-            border
-            border-zinc-800
-            rounded-3xl
-            p-8
-            hover:border-white
-            hover:-translate-y-2
-            transition-all
-            duration-300
-            "
-          >
+          <div className="flex justify-center">
 
-            <h3 className="text-2xl font-semibold">
-
-              RecruitIQ AI
-
-            </h3>
-
-            <p className="text-zinc-400 mt-4">
-
-              Rank candidates beyond keyword matching.
-
-            </p>
-
-            <p className="mt-10">
-
-              Explore →
-
-            </p>
-
-          </div>
-
-          <div
-            className="
-            border
-            border-zinc-800
-            rounded-3xl
-            p-8
-            hover:border-white
-            hover:-translate-y-2
-            transition-all
-            duration-300
-            "
-          >
-
-            <h3 className="text-2xl font-semibold">
-
-              ProjeX
-
-            </h3>
-
-            <p className="text-zinc-400 mt-4">
-
-              Project management for modern teams.
-
-            </p>
-
-            <p className="mt-10">
-
-              Explore →
-
-            </p>
+            <HeroSphere />
 
           </div>
 
@@ -219,9 +100,60 @@ export default function RecruiterPage() {
 
       </section>
 
-      {/* About */}
+      {/* WORK */}
 
-      <section className="max-w-7xl mx-auto px-8 py-40">
+      <section
+        id="work"
+        className="max-w-7xl mx-auto px-8 py-32"
+      >
+
+        <h2 className="text-5xl font-bold mb-16">
+
+          Selected Work
+
+        </h2>
+
+        <div className="grid md:grid-cols-3 gap-8">
+
+          {projects.map((project) => (
+
+            <div
+              key={project.title}
+              className="border border-zinc-800 rounded-3xl p-8 hover:border-white hover:-translate-y-2 transition-all duration-300 cursor-pointer"
+            >
+
+              <h3 className="text-2xl font-semibold">
+
+                {project.title}
+
+              </h3>
+
+              <p className="text-zinc-400 mt-5 leading-relaxed">
+
+                {project.desc}
+
+              </p>
+
+              <div className="mt-10">
+
+                Explore →
+
+              </div>
+
+            </div>
+
+          ))}
+
+        </div>
+
+      </section>
+
+      {/* ABOUT */}
+
+      <section
+        id="about"
+        className="max-w-7xl mx-auto px-8 py-32"
+      >
 
         <h2 className="text-5xl font-bold">
 
@@ -229,21 +161,24 @@ export default function RecruiterPage() {
 
         </h2>
 
-        <p className="text-zinc-400 text-xl leading-relaxed max-w-4xl mt-10">
+        <p className="text-zinc-400 text-xl max-w-4xl mt-10 leading-relaxed">
 
-          ECE graduate passionate about backend engineering,
-          AI systems and developer tools.
+          I'm an Electronics and Communication Engineering graduate who enjoys
+          building AI-powered products, backend systems and developer tools.
 
-          I enjoy building products that feel thoughtful,
-          scalable and genuinely useful.
+          I care about clean architecture, intuitive user experiences and
+          solving real-world problems through software.
 
         </p>
 
       </section>
 
-      {/* Skills */}
+      {/* SKILLS */}
 
-      <section className="max-w-7xl mx-auto px-8 py-40">
+      <section
+        id="skills"
+        className="max-w-7xl mx-auto px-8 py-32"
+      >
 
         <h2 className="text-5xl font-bold">
 
@@ -257,15 +192,7 @@ export default function RecruiterPage() {
 
             <div
               key={skill}
-              className="
-              border
-              border-zinc-800
-              rounded-full
-              px-5
-              py-3
-              hover:border-white
-              transition
-              "
+              className="border border-zinc-800 rounded-full px-6 py-3 hover:border-white hover:bg-zinc-900 transition-all"
             >
 
               {skill}
@@ -278,9 +205,9 @@ export default function RecruiterPage() {
 
       </section>
 
-      {/* Experience */}
+      {/* EXPERIENCE */}
 
-      <section className="max-w-7xl mx-auto px-8 py-40">
+      <section className="max-w-7xl mx-auto px-8 py-32">
 
         <h2 className="text-5xl font-bold">
 
@@ -288,7 +215,7 @@ export default function RecruiterPage() {
 
         </h2>
 
-        <div className="mt-16 space-y-14">
+        <div className="mt-16 space-y-16">
 
           <div>
 
@@ -298,9 +225,9 @@ export default function RecruiterPage() {
 
             </p>
 
-            <h3 className="text-2xl mt-2">
+            <h3 className="text-3xl mt-2">
 
-              B.Tech ECE Graduate
+              B.Tech in Electronics & Communication Engineering
 
             </h3>
 
@@ -314,25 +241,9 @@ export default function RecruiterPage() {
 
             </p>
 
-            <h3 className="text-2xl mt-2">
+            <h3 className="text-3xl mt-2">
 
-              Building AI Products
-
-            </h3>
-
-          </div>
-
-          <div>
-
-            <p className="text-zinc-500">
-
-              Present
-
-            </p>
-
-            <h3 className="text-2xl mt-2">
-
-              Exploring Backend Engineering
+              Building AI Applications & Full Stack Projects
 
             </h3>
 
@@ -342,9 +253,12 @@ export default function RecruiterPage() {
 
       </section>
 
-      {/* Contact */}
+      {/* CONTACT */}
 
-      <section className="max-w-7xl mx-auto px-8 py-40">
+      <section
+        id="contact"
+        className="max-w-7xl mx-auto px-8 py-32"
+      >
 
         <h2 className="text-5xl font-bold">
 
@@ -352,57 +266,27 @@ export default function RecruiterPage() {
 
         </h2>
 
-        <p className="text-zinc-400 text-xl mt-10">
+        <p className="text-zinc-400 text-xl mt-8">
 
-          Let's build something meaningful.
+          Let's build something meaningful together.
 
         </p>
 
-        <div className="flex gap-6 mt-12 flex-wrap">
+        <div className="flex flex-wrap gap-5 mt-12">
 
-          <button
-            className="
-            border
-            border-zinc-800
-            rounded-full
-            px-6
-            py-3
-            hover:border-white
-            transition
-            "
-          >
+          <button className="border border-zinc-800 rounded-full px-7 py-3 hover:border-white transition">
 
             Email
 
           </button>
 
-          <button
-            className="
-            border
-            border-zinc-800
-            rounded-full
-            px-6
-            py-3
-            hover:border-white
-            transition
-            "
-          >
+          <button className="border border-zinc-800 rounded-full px-7 py-3 hover:border-white transition">
 
             Github
 
           </button>
 
-          <button
-            className="
-            border
-            border-zinc-800
-            rounded-full
-            px-6
-            py-3
-            hover:border-white
-            transition
-            "
-          >
+          <button className="border border-zinc-800 rounded-full px-7 py-3 hover:border-white transition">
 
             LinkedIn
 
